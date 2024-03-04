@@ -19,6 +19,8 @@ const Hero = () => {
         <div className='w-[500px] hidden bg-[#55e6a5] relative lg:flex items-center rounded-full h-[500px]'>
           <Image src="/images/shuvo.jpg" alt="user" layout="fill" className="object-cover rounded-full"/>
         </div>
+        <p>lorem
+        </p>
 
       </div>
     </div>
