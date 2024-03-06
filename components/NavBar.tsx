@@ -1,4 +1,4 @@
-import { Bars3Icon } from '@heroicons/react/16/solid'
+import { Bars2Icon, Bars3Icon } from '@heroicons/react/16/solid'
 import React from 'react'
 
 interface props{
@@ -9,7 +9,7 @@ interface props{
 
 const NavBar = ({openNav}:props) => {
   return (
-    <div className='hidden sticky z-[10000] md:block w-[100%] top-0 h-[12vh] bg-[#141c27] shadow-md'>
+    <div className='hidden fixed z-[10000] md:block w-[100%] top-0 h-[12vh] bg-[#141c27] shadow-md'>
         <div className='flex items-center justify-between w-[80%] mx-auto h-[100%]'>
             <h1 className='flex-[0.6] cursor-pointer text-[25px] text-white font-bold'>
                 WEB
@@ -20,7 +20,9 @@ const NavBar = ({openNav}:props) => {
             <div className='nav-link'>PROJECTS</div>
             <div className='nav-link'>CONTACT ME</div>
           
-            <div onClick={openNav}><Bars3Icon className='w-[2rem] md:hidden h-[2rem] cursor-pointer text-yellow-300'/></div>
+            <div onClick={openNav}>
+              <Bars3Icon className='w-[2rem] h-[2rem] md:hidden cursor-pointer text-yellow-300'/>
+            </div>
         </div>
         
     </div>

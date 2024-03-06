@@ -1,3 +1,4 @@
+import About from '@/components/About';
 import Hero from '@/components/Hero';
 import MobileNav from '@/components/MobileNav';
 import NavBar from '@/components/NavBar'
@@ -19,6 +20,10 @@ const HomePage = () => {
         <NavBar openNav={openNav}/>
         {/* Hero section */}
         <Hero/>
+        {/* About section */}
+        <div className='relative z-[50]'>
+          <About/>
+        </div>
         
       </div>
     </div>

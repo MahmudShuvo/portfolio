@@ -66,14 +66,14 @@ const Particle = () => {
             default: "bounce",
           },
           random: false,
-          speed: 6,
+          speed: 5,
           straight: false,
         },
         number: {
           density: {
             enable: true,
           },
-          value: 85,
+          value: 100,
         },
         opacity: {
           value: 0.6,
@@ -82,7 +82,7 @@ const Particle = () => {
           type: "circle",
         },
         size: {
-          value: { min: 1, max: 5 },
+          value: { min: 2, max: 5 },
         },
       },
       detectRetina: true,
