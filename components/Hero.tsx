@@ -4,14 +4,14 @@ import TextEffect from './TextEffect'
 import Image from "next/image"
 import { ArrowDownTrayIcon } from '@heroicons/react/16/solid'
 import { PlayCircleIcon } from '@heroicons/react/16/solid'
-
+import image_shouvo from "@/public/images/shuvo.jpg"
 
 const Hero = () => {
   return (
-    <div className="h-[88vh] bg-[url('/images/banner.jpg')] bg-cover bg-center mt-[12vh]">
+    <div className="min-h-[88vh] bg-[url('/images/banner.jpg')] bg-cover bg-center mt-[12vh]">
       
       <Particle/>
-      <div className='w-[80%] grid-cols-1 mx-auto grid lg:grid-cols-2 gap-[3rem] h-[100%] items-center'>
+      <div className='w-[80%] grid-cols-1 mx-auto grid lg:grid-cols-2 gap-[3rem] h-full items-center'>
         <div>
         <h1 className='text-[35px] md:text-[40px] text-white font-bold'>
           Assalamualaikum. I am <span className='text-yellow-400'>Mahmudul Hassan</span>
@@ -32,8 +32,8 @@ const Hero = () => {
           </button>
         </div>
         </div>
-        <div className='w-[500px] hidden bg-[#55e6a5] relative lg:flex items-center rounded-full h-[500px]'>
-          <Image src="/images/shuvo.jpg" alt="user" layout="fill" className="object-cover rounded-full"/>
+        <div className='md:w-[500px] h-[300px] w-[300px]  bg-[#55e6a5] relative lg:flex items-center rounded-full md:h-[500px] mb-[4vh] md:mb-none'>
+          <Image src={image_shouvo} alt="user" layout="fill" className="object-cover rounded-full"/>
         </div>
         
 
