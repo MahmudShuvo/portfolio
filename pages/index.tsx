@@ -1,8 +1,13 @@
 import About from '@/components/About';
 import Hero from '@/components/Hero';
 import MobileNav from '@/components/MobileNav';
+import MyInterests from '@/components/MyInterests';
 import NavBar from '@/components/NavBar'
+import Skills from '@/components/Skills';
+
 import React, { useState} from 'react'
+
+
 
 
 const HomePage = () => {
@@ -23,8 +28,15 @@ const HomePage = () => {
         {/* About section */}
         <div className='relative z-[50]'>
           <About/>
+          {/* My interests */}
+          <MyInterests/>
+          {/* Education and Skills */}
+          <Skills/>
         </div>
-        
+        {/* login banizzik */}
+        <div>
+          
+        </div>
       </div>
     </div>
   )

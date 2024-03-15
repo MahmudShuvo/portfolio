@@ -14,6 +14,7 @@ const MobileNav = ({nav,closeNav}:props) => {
         <div className='nav-link-mobile'>HOME</div>
         <div className='nav-link-mobile'>ABOUT ME</div>
         <div className='nav-link-mobile'>PROJECTS</div>
+        <div className='nav-link-mobile'>BLOG</div>
         <div className='nav-link-mobile'>CONTACT ME</div>
     </div>
     <div onClick={closeNav} className='absolute z-[10000000] cursor-pointer top-[2rem] right-[2rem] w-[2rem] h-[2rem] text-yellow-400'>

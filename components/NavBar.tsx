@@ -18,6 +18,7 @@ const NavBar = ({openNav}:props) => {
             <div className='hidden md:block nav-link'>HOME</div>
             <div className='hidden md:block nav-link'>ABOUT ME</div>
             <div className='hidden md:block nav-link'>PROJECTS</div>
+            <div className='hidden md:block nav-link'>BLOG</div>
             <div className='hidden md:block nav-link'>CONTACT ME</div>
           
             <div onClick={openNav}>
