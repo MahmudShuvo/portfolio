@@ -3,6 +3,8 @@ import Hero from '@/components/Hero';
 import MobileNav from '@/components/MobileNav';
 import MyInterests from '@/components/MyInterests';
 import NavBar from '@/components/NavBar'
+import Projects from '@/components/Projects';
+import Recomandation from '@/components/Recomandation';
 import Skills from '@/components/Skills';
 
 import React, { useState} from 'react'
@@ -32,9 +34,11 @@ const HomePage = () => {
           <MyInterests/>
           {/* Education and Skills */}
           <Skills/>
-        </div>
-        {/* login banizzik */}
-        <div>
+          {/* Project */}
+          <Projects/>
+          {/* Recommandations */}
+          <Recomandation/>
+        
           
         </div>
       </div>

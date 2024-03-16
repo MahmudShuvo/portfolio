@@ -14,7 +14,7 @@ const Skills = () => {
             </div>
             <div>
                 <SkillsItem title="BAF SHAHEEN COLLEGE, DHAKA" year="2017-2019" descrip='GPA 4.92 in HSC(science)'/>
-                <SkillsItem title="INTERNSHIP (Banizzik.com)" year="2024(February-May)" descrip='Using typescript, react js and tailwind css for frontend development '/>
+                <SkillsItem title="INTERNSHIP(Banizzik.com)" year="2024(February-May)" descrip='Using typescript, react js and tailwind css for frontend development '/>
                 <SkillsLanuguage skill1="React JS" skill2="NEXT JS" skill3="typescript" level1="w-[81%]" level2="w-[78%]" level3="w-[60%]"/>
             </div>
 
