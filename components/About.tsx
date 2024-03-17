@@ -10,7 +10,7 @@ const About = () => {
                         About Me
                     </h1>
                     <h2 className='text-[25px] md:text-[35px] lg:text-[45px] md:leading-[3rem] leading-[2rem] capitalize mb-[3rem] font-bold text-white'>
-                        Sports <span className='text-yellow-400'>Enthusiastic</span> 
+                        Sports <span className='text-yellow-400'>Enthusiast</span> 
                     </h2>
                     <div className='mb-[3rem] flex items-center md:space-x-10'>
                         <span className='w-[100px] hidden md:block h-[5px] bg-slate-400 rounded-sm'></span>
