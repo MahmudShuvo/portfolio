@@ -8,7 +8,7 @@ const Skills = () => {
         <h1 className='heading'>Education  <span className='text-yellow-400'>Experience & Skills</span></h1>
         <div className='w-[80%] mx-auto pt-[4rem] md:pt-[8rem] grid gris-cols-1 md:grid-cols-2 gap-[2rem] items-center '>
             <div>
-                <SkillsItem title="BRAC UNIVERSITY" year="2020-2024" descrip='BSc in Computer Science. Thesis publication is on process.'/>
+                <SkillsItem title="BRAC UNIVERSITY" year="2020-2024" descrip='BSc in Computer Science and Engineering. Thesis publication is on process.'/>
                 <SkillsItem title="BAF SHAHEEN COLLEGE, DHAKA" year="2017-2019" descrip='GPA 4.92 in HSC(science)'/>
                 <SkillsLanuguage skill1="Deep Learning" skill2="Machine Learning" skill3="Image processing" level1="w-[91%]" level2="w-[88%]" level3="w-[80%]"/>
             </div>

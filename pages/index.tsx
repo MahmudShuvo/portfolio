@@ -1,4 +1,6 @@
 import About from '@/components/About';
+import Certificates from '@/components/Certificates';
+import Footer from '@/components/Footer';
 import Hero from '@/components/Hero';
 import MobileNav from '@/components/MobileNav';
 import MyInterests from '@/components/MyInterests';
@@ -34,10 +36,18 @@ const HomePage = () => {
           <MyInterests/>
           {/* Education and Skills */}
           <Skills/>
-          {/* Project */}
+          {/* Project and papers*/}
           <Projects/>
+          
+
           {/* Recommandations */}
           <Recomandation/>
+          {/* Certifications */}
+          <Certificates/>
+
+          {/* Footer */}
+          <Footer/>
+
         
           
         </div>

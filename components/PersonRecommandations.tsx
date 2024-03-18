@@ -6,10 +6,11 @@ interface Props{
     name:string;
     role:string;
     image:string;
+    talk:string;
 
 }
 
-const PersonRecommandations = ({name,role,image}:Props) => {
+const PersonRecommandations = ({name,role,image,talk}:Props) => {
   return (
     <div className='flex flex-col text-center justify-center'>
         <Image src={image} alt={name} width={100} height={100} objectFit='contain' className='mx-auto mb-[2rem] rounded-full'/>
@@ -22,7 +23,7 @@ const PersonRecommandations = ({name,role,image}:Props) => {
         </div>
         <h1 className='text-[25px] text-white mt-[1rem]'>{name}</h1>
         <p className='text-[18px] text-white opacity-75 mt-[0.5rem] mb-[1.4rem]'>{role}</p>
-        <p className='text-[16px] text-white oacity-50 w-[90%] md:w-[50%] mx-auto'>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Adipisci voluptatum repellendus quos blanditiis laboriosam ut unde veniam officiis placeat aliquid ea voluptate nihil excepturi soluta omnis, nobis vero aliquam corrupti?</p>
+        <p className='text-[16px] text-white oacity-50 w-[90%] md:w-[50%] mx-auto'>{talk}</p>
     </div>
   )
 }
