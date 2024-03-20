@@ -6,32 +6,32 @@ const Projects = () => {
     <div className='bg-[#02050a] pt-[4rem] md:pt-[8rem] pb-[1rem]'>
         <h1 className='heading'>Projects<span className='text-yellow-400'> & Papers</span></h1>
         <div className='w-[80%] pt-[2rem] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[2rem]'>
-            <div>
+            <div data-aos="fade-up" data-aos-delay="0">
                 <div className='transform cursor-pointer hover:-translate-y-6 transition-all duration-200 relative w-[100%] h-[200px] md:h[300px]'>
                     <Image src="/images/rock.jpg" alt="portfolio" layout="fill" object-contain />    
                 </div>
             </div>
-            <div>
+            <div data-aos="fade-up" data-aos-delay="600">
                 <div className='transform cursor-pointer hover:-translate-y-6 transition-all duration-200 relative w-[100%] h-[200px] md:h[300px]'>
                     <Image src="/images/land.jpg" alt="portfolio" layout="fill" object-contain />    
                 </div>
             </div>
-            <div>
+            <div data-aos="fade-up" data-aos-delay="900">
                 <div className='transform cursor-pointer hover:-translate-y-6 transition-all duration-200 relative w-[100%] h-[200px] md:h[300px]'>
                     <Image src="/images/reactjs.jpg" alt="portfolio" layout="fill" object-contain />    
                 </div>
             </div>
-            <div>
+            <div data-aos="fade-up" data-aos-delay="1200">
                 <div className='transform cursor-pointer hover:-translate-y-6 transition-all duration-200 relative w-[100%] h-[200px] md:h[300px]'>
                     <Image src="/images/Imagecaption.png" alt="portfolio" layout="fill" object-contain />    
                 </div>
             </div>
-            <div>
+            <div data-aos="fade-up" data-aos-delay="1500">
                 <div className='transform cursor-pointer hover:-translate-y-6 transition-all duration-200 relative w-[100%] h-[200px] md:h[300px]'>
                     <Image src="/images/climate.png" alt="portfolio" layout="fill" object-contain />    
                 </div>
             </div>
-            <div>
+            <div data-aos="fade-up" data-aos-delay="1800">
                 <div className='transform cursor-pointer hover:-translate-y-6 transition-all duration-200 relative w-[100%] h-[200px] md:h[300px]'>
                     <Image src="/images/thesis.png" alt="portfolio" layout="fill" object-contain />    
                 </div>

@@ -1,5 +1,6 @@
-import { Bars2Icon, Bars3Icon } from '@heroicons/react/16/solid'
-import React from 'react'
+import {Bars3Icon } from '@heroicons/react/16/solid';
+import React from 'react';
+
 
 interface props{
     openNav:()=>void;
@@ -18,8 +19,9 @@ const NavBar = ({openNav}:props) => {
             <div className='hidden md:block nav-link'>HOME</div>
             <div className='hidden md:block nav-link'>ABOUT ME</div>
             <div className='hidden md:block nav-link'>PROJECTS</div>
-            <div className='hidden md:block nav-link'>BLOG</div>
+            <div className='hidden md:block nav-link'>PAPERS</div>
             <div className='hidden md:block nav-link'>CONTACT ME</div>
+          
           
             <div onClick={openNav}>
               <Bars3Icon className='w-[2rem] h-[2rem] md:hidden cursor-pointer text-yellow-300'/>

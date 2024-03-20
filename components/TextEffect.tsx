@@ -5,13 +5,15 @@ const TextEffect = () => {
     <TypeAnimation
       sequence={[
         // Same substring at the start will only be typed out once, initially
-        'React js',
+        'Frontend Developer',
         1500, // wait 1s before replacing "Mice" with "Hamsters"
-        'Next Js',
+        'Backend Developer',
         1500,
         'Data Science',
         1000,
         'Machine Learning',
+        1000,
+        'Deep Learning',
         1000
       ]}
       
