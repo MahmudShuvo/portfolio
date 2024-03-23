@@ -11,7 +11,7 @@ const Projects = () => {
                     <Image src="/images/rock.jpg" alt="portfolio" layout="fill" object-contain />    
                 </div>
                 <div>
-                    <p className='text-white mt-3 mb-18 text-[14px] text-bold'>Rock Paper Scissor game using<span className='text-yellow-400 ml-1'>JavaScript</span></p>
+                    <p className='text-white mt-3 mb-18 text-[14px] text-bold ml-10'>Rock Paper Scissor game using<span className='text-yellow-400 ml-1'>JavaScript</span></p>
                 </div>
             </a>
             <a href="https://github.com/MahmudShuvo/Amazon-Landing-Page" data-aos="fade-up" data-aos-delay="600">
@@ -51,7 +51,7 @@ const Projects = () => {
                     <Image src="/images/thesis.png" alt="portfolio" layout="fill" object-contain />   
                 </div>
                 <div>
-                    <p className='text-white mt-3 mb-18 text-[14px] text-bold'>Autism Detection using<span className='text-yellow-400 ml-1'>Machine Learning</span></p>
+                    <p className='text-white mt-3 mb-18 text-[14px] text-bold ml-10'>Autism Detection using<span className='text-yellow-400 ml-1'>Machine Learning</span></p>
                 </div>
             </a>
 
