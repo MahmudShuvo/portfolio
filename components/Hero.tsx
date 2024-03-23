@@ -18,7 +18,7 @@ const Hero = () => {
       <Particle/>
       <div className='w-[80%] grid-cols-1 mx-auto grid lg:grid-cols-2 gap-[3rem] h-full items-center'>
         <div>
-        <h1 className='text-[35px] md:text-[40px] text-white font-bold'>
+        <h1 className='text-[32px] text-white font-bold'>
           Assalamualaikum. I am <span className='text-yellow-400'>Mahmudul Hassan</span>
         </h1>
         <TextEffect/>
