@@ -11,7 +11,7 @@ const Projects = () => {
                     <Image src="/images/w1.jpg" alt="portfolio" layout="fill" object-contain />    
                 </div>
                 <div>
-                    <p className='text-white mt-3 mb-18 text-[14px] text-bold ml-5'>Real Weather APP using<span className='text-yellow-400 ml-1'>OpenWeatherMap API</span></p>
+                    <p className='text-white mt-3 mb-18 text-[14px] text-bold ml-5'>Weather APP using<span className='text-yellow-400 ml-1'>OpenWeatherMap API</span></p>
                 </div>
             </a>
             <a href="https://github.com/MahmudShuvo/Amazon-Landing-Page" data-aos="fade-up" data-aos-delay="600">
