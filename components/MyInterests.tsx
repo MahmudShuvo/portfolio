@@ -26,7 +26,7 @@ const MyInterests = () => {
             <div >
                 <div className='bg-blue-700 hover:scale-110 transform transition-all duration-300 hover:rotate-6 uppercase fpnt-semibold text-center p-[2rem]'>
                     <CommandLineIcon className='w-[6rem] h-[6rem] mx-auto text-[#d3fae8]'/>
-                    <h1 className='text-[20px] md:text-[27px] mt-[1.5rem] mb-[1.5rem]'>Machine Learning</h1>
+                    <h1 className='text-[20px] md:text-[26px] mt-[1.5rem] mb-[1.5rem]'>Machine Learning</h1>
                     <p className='text-[15px] text-[#d3d2d2] font-normal'>Classic ML Algorithms, CNN</p>
 
                 </div>
