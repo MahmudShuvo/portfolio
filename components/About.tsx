@@ -19,8 +19,8 @@ const About = () => {
                     </div>
                 </div>
                 <div data-aos="flip-left" data-aos-delay="300" className='lg:w-[500px] mx-auto md:mx-0 mt-[2rem] lg:mt-0 lg:h-[500px] w-[300px] h-[300px] relative '>
-                    <Image src="/images/RS Champion.jpg" alt="user" layout="fill" objectFit="contain" className="relative z-[11] w-[100%] h-[100%] object-contain"/>
-                    <div className='absolute w-[100%] h-[100%] z-[10] bg-[#55e6a5] top-[-2rem] right-[-2rem]'></div>  
+                    <Image src="/images/jersey.jpg" alt="user" layout="fill" objectFit="contain" className="relative z-[11] w-[100%] h-[100%] object-contain"/>
+                    <div className='absolute w-[57%] h-[100%] z-[5] bg-[#55e6a5] top-[-0.4rem] left-[7rem]'></div>  
 
                 </div>
 
