@@ -36,8 +36,8 @@ const SliderCertificate = () => {
       {/* AllCertificates */}
       <AllCertificates image="/images/ssc.jpg" name="SSC TRANSCRIPT" talk='Secondary School Certificate in 2017' />
       <AllCertificates image="/images/hsc.jpg" name="HSC TRANSCRIPT" talk='Higher Secondary Certificate in 2019' />
-      <AllCertificates image="/images/BRAC.png" name="BSc in CSE" talk='Will be done within MAY 2024 In Shaa Allah' />
-      <AllCertificates image="/images/thesiscover.png" name="Autism Detection Using Deep Learning" talk='Will be done within MAY 2024 In Shaa Allah' />
+      <AllCertificates image="/images/BRAC.png" name="Bachelor of Science in Computer Science" talk='Undergraduation' />
+      <AllCertificates image="/images/thesiscover.png" name="Autism Detection using Machine Learning" talk='Publication' />
       
       
 </Carousel>

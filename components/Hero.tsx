@@ -4,7 +4,7 @@ import TextEffect from './TextEffect'
 import Image from "next/image"
 import { ArrowDownTrayIcon } from '@heroicons/react/16/solid'
 import { PlayCircleIcon } from '@heroicons/react/16/solid'
-import image_shouvo from "@/public/images/shuvo.jpg"
+import image_shouvo from "@/public/images/me.jpg"
 
 
 

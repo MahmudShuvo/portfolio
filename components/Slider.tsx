@@ -33,10 +33,10 @@ const Slider = () => {
     responsive={responsive}
     itemClass='item'>
       {/* Person Recommandations */}
-      <PersonRecommandations image="/images/annajiat.jpg" name="Annajiat Alim Rasel" role="Senior Lecturer" talk='Published a paper under me and working on two more papers.' />
-      <PersonRecommandations image="/images/sams.jpg" name="Sams Musa" role="Web Developer" talk='Did Internship under me' />
+      <PersonRecommandations image="/images/annajiat.jpg" name="Annajiat Alim Rasel" role="Senior Lecturer" talk='Published a paper under me and working on two more papers' />
+      <PersonRecommandations image="/images/sams.jpg" name="Sams Musa" role="Web Developer" talk='' />
       <PersonRecommandations image="/images/dd.jpg" name="David Dowland" role="Register BRACU" talk='' />
-      <PersonRecommandations image="/images/ashraful.jpg" name="Dr. Md. Ashraful Alam" role="Thesis Supervisor" talk='Hardworking and attentive student of mine' />
+      <PersonRecommandations image="/images/ashraful.jpg" name="Dr. Md. Ashraful Alam" role="Thesis Supervisor" talk='' />
 
   
 </Carousel>

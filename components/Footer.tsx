@@ -15,7 +15,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <h1 className='text-[25px] mb-[0.2rem] font-semibold text-white'>Address</h1>
-                    <p className='text-[17px] w-[90%] text-white opacity-60'>House 42, DIT Project, <br/>Middle Badda,<br/> Dhaka</p>
+                    <p className='text-[17px] w-[90%] text-white opacity-60'>House 61, DIT Project, <br/>Middle Badda,<br/> Dhaka</p>
                 </div>
         
             </div>
@@ -48,11 +48,11 @@ const Footer = () => {
             </div>
             <div data-aos="fade-right"
      data-aos-offset="300"
-     data-aos-easing="ease-in-sine" className='flex items-center space-x-10'>
+     data-aos-easing="ease-in-sine" className='flex items-center space-x-6'>
                 <a href='https://www.linkedin.com/in/mahmudul-hassan-shuvo-5810781a7/' className='text-[16px] text-white opacity-80 font-semibold'><FaLinkedin className='h-[20px] w-[20px]'/>LinkedIn</a>
-                <a href='https://github.com/MahmudShuvo' className='text-[16px] text-white opacity-80 font-semibold'><FaGithub className='h-[20px] w-[20px]'/>GitHub</a>
-                <a href='https://www.facebook.com/speaakout.spshuvo' className='text-[16px] text-white opacity-80 font-semibold'><FaFacebook className='h-[20px] w-[20px]'/>Facebook</a>
-                <a href='https://www.instagram.com/_mahmud_shuvo/' className='text-[16px] text-white opacity-80 font-semibold'><FaInstagram className='h-[20px] w-[20px]'/>Instagram</a>
+                <a href='https://github.com/MahmudShuvo' className='text-[16px]  text-white opacity-80 font-semibold'><FaGithub className='h-[20px] w-[20px]'/>GitHub</a>
+                <a href='https://www.facebook.com/speaakout.spshuvo' className='text-[16px]  text-white opacity-80 font-semibold'><FaFacebook className='h-[20px] w-[20px]'/>Facebook</a>
+                <a href='https://www.instagram.com/_mahmud_shuvo/' className='text-[16px]  text-white opacity-80 font-semibold'><FaInstagram className='h-[20px] w-[20px]'/>Instagram</a>
             </div>
         </div>
         <div>
