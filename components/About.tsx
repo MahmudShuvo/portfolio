@@ -15,7 +15,7 @@ const About = () => {
                     <div className='mb-[3rem] flex items-center md:space-x-10'>
                         <span className='w-[100px] hidden md:block h-[5px] bg-slate-400 rounded-sm'></span>
                         <p data-aos="fade-up"
-     data-aos-anchor-placement="center-bottom" className='text-[19px] text-slate-300 w-[80%]'>I love playing and watching football. I was very lucky to represent my university team as a center midfielder in tournaments like Prothom Alo, BUFT, Bangabandhu Gold Cup for the last two years. Anything related to football or any other game boosts me up. I love to learn and know new stuffs of coding. But, I think love for sports is what describe me the most. </p>
+     data-aos-anchor-placement="center-bottom" className='text-[19px] text-slate-300 w-[80%]'>I love playing and watching football. I was very lucky to represent my university team as a center midfielder in tournaments like Prothom Alo, BUFT, Bangabandhu Gold Cup for the last two years. Anything related to football or any other game boosts me up. I love to learn and take new challenges. I think love for sports is what describe me the most. </p>
                     </div>
                 </div>
                 <div data-aos="flip-left" data-aos-delay="300" className='lg:w-[500px] mx-auto md:mx-0 mt-[2rem] lg:mt-0 lg:h-[500px] w-[300px] h-[300px] relative '>
